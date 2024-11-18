@@ -53,9 +53,17 @@ void foo() {
 }
 
 int main() {
-  foo(); // The first encounter of foo bbl. This will trigger an instrumentation.
+  /*
+  * The first encounter of foo bbl. This will trigger an instrumentation,
+  * within which we can change the original form of the bbl, as well as access context specific data,
+  * e.g. which used regs are used or what is the memory access pattern.
+  */
+  foo();
+
   foo(); // The 2nd encounter of foo bbl. This will not trigger instrumentation anymore. Because the code has already been potentially changed.
   foo(); // The 3d encounter of foo bbl. This will not trigger instrumentation anymore. Because the code has already been potentially changed.
+
+  return 0;
 }
 ```
 </details>
