@@ -71,7 +71,7 @@ int main() {
 
 ## DAG
 
-Information avaiable during the instrumentation should be sufficient to construct a DAG, which represents an execution of a program at hand.
+Information available during the instrumentation should be sufficient to construct a DAG, which represents an execution of a program at hand.
 Specifically, we need:
 
 1. Nodes, which correspond to variables. Nodes are of two types:
@@ -81,7 +81,7 @@ Specifically, we need:
 
 Hence to construct a DAG we need to identify what are nodes in our instrumented program, and what are transformations.
 
-**Nodes** aka variables are formally defined as any values that (eventually?) trace its origins to memory.
+**Nodes** (aka variables) are formally defined as any values that (eventually?) trace its origins to memory
 
 <details>
   <summary>Example</summary>
@@ -93,8 +93,8 @@ Denoised assembly of a potential basic block (actually corresponds to `foo` func
 movl   $0x4,-0x4(%rbp) // Declare int with value 4
 movl   $0x3,-0x8(%rbp) // Declare int with value 3
 mov    -0x8(%rbp),%eax // Move 2nd declaration to register eax preparing it for the OP
-imul   -0x4(%rbp),%eax // Using direct stack access for the 1st operand, and eax for the 2nd
-mov    %eax,-0xc(%rbp) // Storing the result onto stack
+imul   -0x4(%rbp),%eax // Use direct stack access for the 1st operand, and eax for the 2nd
+mov    %eax,-0xc(%rbp) // Store the result onto stack
 ...
 ```
 
@@ -119,7 +119,7 @@ variables.
 
 ### Nuances
 
-Effective addresses for the stack based variables for the same basic block, would probably
+Effective addresses for the stack based variables for the same basic block, could potentially
 be the same...
 </details>
 
@@ -127,6 +127,7 @@ be the same...
 
 1. Binary operations
 2. Call instructions
+3. ...
 
 
 ## Summary
@@ -146,8 +147,8 @@ to grant sufficient information to construct a DAG:
 movl   $0x4,-0x4(%rbp) // Declare int with value 4
 movl   $0x3,-0x8(%rbp) // Declare int with value 3
 mov    -0x8(%rbp),%eax // Move 2nd declaration to register eax preparing it for the OP
-imul   -0x4(%rbp),%eax // Using direct stack access for the 1st operand, and eax for the 2nd
-mov    %eax,-0xc(%rbp) // Storing the result onto stack
+imul   -0x4(%rbp),%eax // Use direct stack access for the 1st operand, and eax for the 2nd
+mov    %eax,-0xc(%rbp) // Store the result onto stack
 ...
 ```
 </details>
