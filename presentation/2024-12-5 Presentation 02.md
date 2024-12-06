@@ -10,8 +10,8 @@
 To construct a graph we need a corresponding set of nodes N and corresponding set of
 edges E.
 
-In our case each node represents either a set of variables used to carry out some atomic
-transofrmation or a set of nodes that are the results of those transformations. Hence,
+In our case each node represents either a variable used to carry out an atomic
+transofrmation or a variable that becomes the results of that transformation. Hence,
 we naturally have producing nodes and produced nodes. Those nodes are the nodes of the DAG
 that we wish to extract.
 
