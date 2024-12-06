@@ -22,7 +22,7 @@ the edges.
 <details>
   <summary>For a binary operation</summary>
 
-In case of a binary operation the node producing rule is as follows:
+In case of a binary operation the node producing rule could be as follows:
 
 ```text
 B: N x N -> N
@@ -36,11 +36,11 @@ or
 fadd -0x8(%eax), %edx # [eax - 0x8] + edx -> edx
 ```
 
-Therefore, it is safe to say that when the transformation is invoked,
-valid values (producing nodes) must be present in the registers used as operands.
+When the transformation is invoked, we need valid producing nodes to be present in the registers, which
+are referenced for use as operands.
 
 Hence, if we faithfully track all IO to registers and memory, then at the moment of analysing
-a transformation instruction we must be in possesion of all the information needed to construct
+a transformation instruction we must have all the information needed to construct
 a proper subgraph.
 
 </details>
