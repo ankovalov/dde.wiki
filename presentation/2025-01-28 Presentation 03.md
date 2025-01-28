@@ -11,7 +11,7 @@
 ## Tool enhancement
 
 <details>
-  <summary>**BOPS**</summary>
+  <summary>BOPS</summary>
 
 As of now the tool keeps track only of {+, \*, -, /, ~}.
 It is, of course, a limited subset, but interesting enough. Such restriction, however, allowed
@@ -21,7 +21,7 @@ operations.
 </details>
 
 <details>
-  <summary>**Tracking mechanics and extension of the op set**</summary>
+  <summary>Tracking mechanics and extension of the op set</summary>
 
 1. Whenever an instruction of interest is encoutered we use it's context to extract information
 useful for the graph, e.g.
@@ -41,7 +41,7 @@ call @sin
 </details>
 
 <details>
-  <summary>**ABI for Pin tool**</summary>
+  <summary>ABI for Pin tool</summary>
 
 We define our own ABI to communicate something from the instrumented program to the instrumenting
 program (pin tool).
