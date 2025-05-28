@@ -11,7 +11,7 @@ two most important stages.
 
 In a nutshell, (1) step executes on the granularity of traces. These are pretty much like
 basic blocks - sequential segments of code, which compiler groups for analysis.
-Pin, also groups such segments for instrumentation. In particular, it uses traces
+Pin also groups such segments for instrumentation. In particular, it uses traces
 to inject instructions that return the control flow back to the pin for further instrumentation.
 
 It, however, does it in a JIT-compilation manner. E.g. imagine a set of original instructions
